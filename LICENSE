@@ -1,0 +1,41 @@
+Creature Journey: licencia de uso
+Copyright (c) 2026 MarcoTecDev. Todos los derechos reservados.
+
+La aplicación es gratuita, pero NO es software libre ni de código abierto. Su
+código es privado.
+
+SE PERMITE, gratis y para uso personal:
+  - Descargar, instalar y usar la aplicación desde la sección Releases oficial.
+  - Compartir el enlace a este repositorio.
+
+NO SE PERMITE, sin permiso previo y por escrito del autor:
+  - Modificar la aplicación, descompilarla o extraer su código, salvo en lo que
+    la ley permita siempre, o crear obras derivadas.
+  - Copiar el código, entero o en parte, para usarlo en otro proyecto.
+  - Volver a publicar o distribuir el código o la aplicación, tal cual o con cambios.
+  - Venderla o usarla con fines comerciales.
+  - Presentarla como propia o usar su nombre o su icono en otro proyecto.
+
+GitHub permite a sus usuarios ver y bifurcar los repositorios públicos dentro
+de GitHub. Esta licencia no concede ningún derecho más allá de eso.
+
+MATERIAL DE TERCEROS. Esta licencia solo cubre lo hecho para Creature Journey.
+Las bibliotecas, los datos, los textos, las letras, los sonidos y las imágenes
+de terceros conservan su autoría y su propia licencia, que no se limita aquí;
+en especial, los textos derivados de WikiDex siguen bajo CC BY-SA 3.0. El
+detalle está en el README y en public/sonidos/LICENCIAS.md. Pokémon, sus
+nombres, sus personajes y sus imágenes pertenecen a Nintendo, Creatures Inc.,
+GAME FREAK inc. y The Pokémon Company.
+
+SIN GARANTÍA. La aplicación se ofrece tal cual, sin garantía de ningún tipo. En
+la medida en que lo permita la ley, el autor no responde de los daños que
+pueda causar su uso.
+
+------------------------------------------------------------------------------
+English summary (the Spanish text above prevails)
+
+Copyright (c) 2026 MarcoTecDev. All rights reserved. This is free to use but
+NOT open source, and its source code is private. You may download and use the
+official releases for personal use. You may not modify, copy, redistribute,
+sell or create derivative works without prior written permission.
+Third-party material keeps its own licence. Provided as is, without warranty.
