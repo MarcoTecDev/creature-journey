@@ -80,8 +80,8 @@ Descarga la aplicación en la sección **Releases** de este repositorio:
 
 | Archivo | Para qué |
 |---|---|
-| `CreatureJourney-Instalador-0.2.1.exe` | Instala `CreatureJourney.exe` y crea accesos en el escritorio y el menú Inicio |
-| `CreatureJourney-Portable-0.2.1.exe` | Se abre sin instalar; guarda sus datos al lado, en `PokemonJourney-datos` |
+| `CreatureJourney-Instalador-0.2.2.exe` | Instala `CreatureJourney.exe` y crea accesos en el escritorio y el menú Inicio |
+| `CreatureJourney-Portable-0.2.2.exe` | Se abre sin instalar; guarda sus datos al lado, en `PokemonJourney-datos` |
 
 > [!NOTE]
 > Los archivos no llevan firma digital, así que Windows puede mostrar «Windows protegió su PC» la primera vez.
@@ -120,7 +120,7 @@ Los juegos marcados como «Próximamente» se ven en la aplicación, pero todav�
 - **Sin partida guardada.** Se abre la última que tengas de ese juego en la aplicación. Si no hay ninguna, el juego se abre en modo guía.
 - **Guardar y exportar.** Todo se guarda al momento en el equipo. En **Ajustes** puedes exportar una partida a un archivo y restaurarla.
 - **Pronóstico.** El mapa de Teselia con el tiempo que hace hoy y los seis días siguientes en cada ciudad y ruta, según el calendario fijo del juego.
-- **Soporte.** Un formulario para contar un fallo, una idea o una duda. Necesita conexión: el mensaje llega a un formulario de Google con lo que escribas y tu versión de la aplicación y de Windows, nada más. Arriba se ve la lista de errores conocidos, los que se están arreglando y los arreglados, con la versión que los corrige.
+- **Soporte.** Un formulario para contar un fallo, una idea o una duda. Necesita conexión: el mensaje llega a una hoja de Google privada con lo que escribas y tu versión de la aplicación y de Windows, nada más. Arriba se ve la lista de errores conocidos, los que se están arreglando y los arreglados, con la versión que los corrige.
 
 ## melonDS
 
@@ -134,7 +134,7 @@ La aplicación solo lee: nunca escribe en la partida ni en el emulador.
 
 El **Resumen** de la partida saluda con tu personaje, marca en el mapa dónde estás y dice cuál es el siguiente paso de la historia. Con el juego abierto, el lugar, las medallas y el tiempo cambian solos. El tiempo parte del que marca el juego y desde ahí lo mide el reloj del PC: el turbo del emulador no lo acelera, la pausa no cuenta y solo suma con la aplicación abierta. El paso se deduce de tus medallas y de los lugares por los que pasas; si no acierta, se corrige con «Ya lo he hecho» o «Paso anterior».
 
-Durante un combate contra otro entrenador o en un encuentro especial (legendarios, singulares, encuentros fijos, los que fueron de N y los Claros Ocultos), el Resumen lo enseña en directo en el sitio del mapa, con los Pokémon y los escenarios del juego, y dice al final si has ganado o perdido. **Mi equipo**, **Mis cajas** y «Sincronizar», en la bolsa, también leen el juego abierto. Los combates en directo solo se han comprobado con Pokémon Blanca 2 en español.
+Durante un combate contra otro entrenador o en un encuentro especial (legendarios, singulares, encuentros fijos, los que fueron de N y los Claros Ocultos), el Resumen lo enseña en directo en el sitio del mapa, con los Pokémon y los escenarios del juego, y dice al final si has ganado o perdido. En Negra 2 y Blanca 2, Yakón tiene su propia entrada, desde la puerta de su gimnasio. **Mi equipo**, **Mis cajas** y «Sincronizar», en la bolsa, también leen el juego abierto. Los combates en directo solo se han comprobado con Pokémon Blanca 2 en español.
 
 El modo en directo necesita Windows. Sin él, el aviso de captura llega al guardar dentro del juego y no hay aviso de los Pokémon que aparecen. Los juegos modificados no son compatibles.
 
