@@ -38,7 +38,7 @@ La primera versión era una guía con un cuaderno al lado. Desde entonces, la ap
 | Rutas y ciudades | Fichas rediseñadas, con fotos nítidas de cada ruta |
 | Portada | Teselia, Sinnoh y Johto, cada región con su fondo y su sonido |
 | Perfil | Iconos y fondos de Pokémon para tu partida |
-| Soporte | Un formulario para contar fallos e ideas |
+| Soporte | Un formulario para contar fallos e ideas, y la lista de errores conocidos, en arreglo y arreglados |
 | Actualizaciones | Un botón que descarga, comprueba e instala la versión nueva |
 
 ## Dos modos, siempre a un clic
@@ -80,8 +80,8 @@ Descarga la aplicación en la sección **Releases** de este repositorio:
 
 | Archivo | Para qué |
 |---|---|
-| `CreatureJourney-Instalador-0.2.0.exe` | Instala `CreatureJourney.exe` y crea accesos en el escritorio y el menú Inicio |
-| `CreatureJourney-Portable-0.2.0.exe` | Se abre sin instalar; guarda sus datos al lado, en `PokemonJourney-datos` |
+| `CreatureJourney-Instalador-0.2.1.exe` | Instala `CreatureJourney.exe` y crea accesos en el escritorio y el menú Inicio |
+| `CreatureJourney-Portable-0.2.1.exe` | Se abre sin instalar; guarda sus datos al lado, en `PokemonJourney-datos` |
 
 > [!NOTE]
 > Los archivos no llevan firma digital, así que Windows puede mostrar «Windows protegió su PC» la primera vez.
@@ -120,7 +120,7 @@ Los juegos marcados como «Próximamente» se ven en la aplicación, pero todav�
 - **Sin partida guardada.** Se abre la última que tengas de ese juego en la aplicación. Si no hay ninguna, el juego se abre en modo guía.
 - **Guardar y exportar.** Todo se guarda al momento en el equipo. En **Ajustes** puedes exportar una partida a un archivo y restaurarla.
 - **Pronóstico.** El mapa de Teselia con el tiempo que hace hoy y los seis días siguientes en cada ciudad y ruta, según el calendario fijo del juego.
-- **Soporte.** Un formulario para contar un fallo, una idea o una duda. Necesita conexión: el mensaje llega a un formulario de Google con lo que escribas y tu versión de la aplicación y de Windows, nada más.
+- **Soporte.** Un formulario para contar un fallo, una idea o una duda. Necesita conexión: el mensaje llega a un formulario de Google con lo que escribas y tu versión de la aplicación y de Windows, nada más. Arriba se ve la lista de errores conocidos, los que se están arreglando y los arreglados, con la versión que los corrige.
 
 ## melonDS
 
