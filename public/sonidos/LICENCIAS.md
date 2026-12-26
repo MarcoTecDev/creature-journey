@@ -228,6 +228,10 @@ Los sonidos de los encuentros importantes son `leyenda.ogg` (la base común, sin
 | `leyenda-ramas.ogg` | «few small branches snapping, close up, high frequency,H6.wav» | Bini_trns | CC0 1.0 | <https://freesound.org/people/Bini_trns/sounds/354103/> | Recorte, filtro, tono, sala y mezcla |
 | `leyenda-ramas.ogg` | «Branch Crack» | lukabea | CC0 1.0 | <https://freesound.org/people/lukabea/sounds/660471/> | Recorte, filtro, tono, sala y mezcla |
 | `leyenda-ramas.ogg` | «rope leathery creaking.wav» | vestibule-door | CC0 1.0 | <https://freesound.org/people/vestibule-door/sounds/664929/> | Recorte, filtro, tono, sala y mezcla |
+| `leyenda-plasma.ogg` | Síntesis propia (`scripts/fetch/sonido-plasma.py`: tormenta, carga y disparo) | Creature Journey | Propia | — | Mezcla |
+| `leyenda-plasma-2.ogg` | Síntesis propia (`scripts/fetch/sonido-plasma.py`: tajo y presentación) | Creature Journey | Propia | — | Mezcla |
+| `leyenda-acromo.ogg` | Síntesis propia (`scripts/fetch/sonido-acromo.py`: latido, análisis, maquinaria y subida) | Creature Journey | Propia | — | Mezcla |
+| `leyenda-acromo-2.ogg` | Síntesis propia (`scripts/fetch/sonido-acromo.py`: destello, golpe y encaje de Klinklang) | Creature Journey | Propia | — | Mezcla |
 | `leyenda-maquina.ogg` | Síntesis propia (zumbido y notas) | Creature Journey | Propia | — | Mezcla |
 | `leyenda-orbe.ogg` | «Dark Energy Build Up» | Qvantor | CC0 1.0 | <https://freesound.org/people/Qvantor/sounds/886827/> | Recorte, filtro, tono, sala y mezcla |
 | `leyenda-orbe.ogg` | «18'' Sabian china swell short reversed.wav» | trivialAccapella | CC0 1.0 | <https://freesound.org/people/trivialAccapella/sounds/425463/> | Recorte, filtro, tono, sala y mezcla |

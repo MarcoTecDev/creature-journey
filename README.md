@@ -80,8 +80,8 @@ Descarga la aplicación en la sección **Releases** de este repositorio:
 
 | Archivo | Para qué |
 |---|---|
-| `CreatureJourney-Instalador-0.2.2.exe` | Instala `CreatureJourney.exe` y crea accesos en el escritorio y el menú Inicio |
-| `CreatureJourney-Portable-0.2.2.exe` | Se abre sin instalar; guarda sus datos al lado, en `PokemonJourney-datos` |
+| `CreatureJourney-Instalador-0.2.3.exe` | Instala `CreatureJourney.exe` y crea accesos en el escritorio y el menú Inicio |
+| `CreatureJourney-Portable-0.2.3.exe` | Se abre sin instalar; guarda sus datos al lado, en `PokemonJourney-datos` |
 
 > [!NOTE]
 > Los archivos no llevan firma digital, así que Windows puede mostrar «Windows protegió su PC» la primera vez.
