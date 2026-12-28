@@ -1,6 +1,6 @@
 # Procedencia y licencia de los sonidos
 
-Los sonidos, salvo los gritos (al final) y la música de `leyenda-n.ogg` (en «Apariciones»), parten de grabaciones con licencia **CC0 1.0** (dominio público, <https://creativecommons.org/publicdomain/zero/1.0/>), que se pueden usar, modificar y redistribuir sin obligación de citar, o se han sintetizado para Creature Journey, sin material de terceros.
+Los sonidos, salvo los gritos (al final) y la música de `leyenda-n.ogg`, `leyenda-ene.ogg`, `leyenda-ene-2.ogg` y `leyenda-ene-4.ogg`, parten de grabaciones con licencia **CC0 1.0** (dominio público, <https://creativecommons.org/publicdomain/zero/1.0/>), que se pueden usar, modificar y redistribuir sin obligación de citar, o se han sintetizado para Creature Journey, sin material de terceros.
 
 La licencia se comprobó el 25 de diciembre de 2026 en la página de cada sonido y, en el paquete de Kenney, también en el `license.txt` que trae.
 
@@ -232,6 +232,13 @@ Los sonidos de los encuentros importantes son `leyenda.ogg` (la base común, sin
 | `leyenda-plasma-2.ogg` | Síntesis propia (`scripts/fetch/sonido-plasma.py`: tajo y presentación) | Creature Journey | Propia | — | Mezcla |
 | `leyenda-acromo.ogg` | Síntesis propia (`scripts/fetch/sonido-acromo.py`: latido, análisis, maquinaria y subida) | Creature Journey | Propia | — | Mezcla |
 | `leyenda-acromo-2.ogg` | Síntesis propia (`scripts/fetch/sonido-acromo.py`: destello, golpe y encaje de Klinklang) | Creature Journey | Propia | — | Mezcla |
+| `leyenda-ene.ogg` | Música de Pokémon Blanco 2: `SEQ_BGM_SW_D_N_ROOM` (la habitación de N) y `SEQ_BGM_E_NEW_G_CIS` (Ghechis) | Nintendo, Creatures y GAME FREAK | © Nintendo, Creatures y GAME FREAK. No es CC0 | — | Dos compases y un compás y medio, tocados con las notas y los instrumentos del juego (`scripts/fetch/sonido-n.py`): enlazados y con sala suave |
+| `leyenda-ene-2.ogg` | Música de Pokémon Blanco 2: `SEQ_BGM_E_N_SWAN` (los encuentros con N) | Nintendo, Creatures y GAME FREAK | © Nintendo, Creatures y GAME FREAK. No es CC0 | — | Cinco compases, igual, con el tempo ajustado a la escena (`scripts/fetch/sonido-n.py`) |
+| `leyenda-ene-4.ogg` | Música de Pokémon Blanco 2: `SEQ_BGM_VS_SWAN_N` (el combate contra N) | Nintendo, Creatures y GAME FREAK | © Nintendo, Creatures y GAME FREAK. No es CC0 | — | Sus primeros cinco segundos, igual (`scripts/fetch/sonido-n.py`) |
+| `leyenda-ene-3.ogg` | Síntesis propia (`scripts/fetch/sonido-n.py`: golpes, aire y brillos de la entrada) | Creature Journey | Propia | — | Mezcla |
+| `leyenda-ene-5.ogg` | Síntesis propia (`scripts/fetch/sonido-n.py`: golpes, aire y brillos de la entrada) | Creature Journey | Propia | — | Mezcla |
+| `leyenda-matis.ogg` | Síntesis propia (`scripts/fetch/sonido-matis.py`: recuerdo, carrera y rabia) | Creature Journey | Propia | — | Mezcla |
+| `leyenda-matis-2.ogg` | Síntesis propia (`scripts/fetch/sonido-matis.py`: brillo y presentación) | Creature Journey | Propia | — | Mezcla |
 | `leyenda-maquina.ogg` | Síntesis propia (zumbido y notas) | Creature Journey | Propia | — | Mezcla |
 | `leyenda-orbe.ogg` | «Dark Energy Build Up» | Qvantor | CC0 1.0 | <https://freesound.org/people/Qvantor/sounds/886827/> | Recorte, filtro, tono, sala y mezcla |
 | `leyenda-orbe.ogg` | «18'' Sabian china swell short reversed.wav» | trivialAccapella | CC0 1.0 | <https://freesound.org/people/trivialAccapella/sounds/425463/> | Recorte, filtro, tono, sala y mezcla |
