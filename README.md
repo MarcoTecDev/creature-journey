@@ -33,9 +33,10 @@ La primera versión era una guía con un cuaderno al lado. Desde entonces, la ap
 | Mi equipo y Mis cajas | Se leen de la partida, sin escribir nada |
 | Mi bolsa | Las bolsas del juego en píxel, con «Sincronizar» |
 | Medallero | Estuche y medallas en 3D que se giran, con la ficha de cada líder |
-| Pronóstico | El tiempo de Teselia hoy y los seis días siguientes |
+| El tiempo | El tiempo de Teselia hoy y los seis días siguientes |
 | Avisos | Registro con capturas, niveles, evoluciones, movimientos, combates, medallas, objetos y lugares |
-| Rutas y ciudades | Fichas rediseñadas, con fotos nítidas de cada ruta |
+| Mapa | Al acercarte aparecen las imágenes reales de rutas y zonas, hasta entrar en ellas |
+| Fichas conectadas | Lugares, Pokémon, objetos, personajes y entrenadores enlazan entre sí |
 | Portada | Teselia, Sinnoh y Johto, cada región con su fondo y su sonido |
 | Perfil | Iconos y fondos de Pokémon para tu partida |
 | Soporte | Un formulario para contar fallos e ideas, y la lista de errores conocidos, en arreglo y arreglados |
@@ -43,7 +44,7 @@ La primera versión era una guía con un cuaderno al lado. Desde entonces, la ap
 
 ## Dos modos, siempre a un clic
 
-El selector «Guía / Partida» del lateral cambia de modo en la misma página. Cada modo tiene su propio menú.
+El selector «Guía / Partida» del lateral cambia de modo en la misma página. Los dos tienen seis secciones, con sus apartados en pestañas; en la partida, lo tuyo va delante.
 
 ![Modo guía: todo el juego para consultar](docs/imagenes/modo-guia.jpg)
 
@@ -51,11 +52,11 @@ La enciclopedia del juego: mapa, rutas y ciudades, Pokédex, dónde conseguir ca
 
 | | |
 |---|---|
-| ![Inicio de la guía](docs/imagenes/captura-guia.jpg) | ![Personajes](docs/imagenes/captura-personajes.jpg) |
+| ![Mapa de Teselia](docs/imagenes/captura-guia.jpg) | ![Personajes](docs/imagenes/captura-personajes.jpg) |
 
 ![Modo partida: lo que llevas y lo que te falta](docs/imagenes/modo-partida.jpg)
 
-Tu aventura: resumen, equipo, cajas, medallas, Pokémon capturados, bolsa, logros y estadísticas. También tienes listas directas con lo que te queda por capturar, recoger, visitar y vencer.
+Tu aventura: resumen, equipo, cajas, medallas, Pokémon capturados, bolsa, logros y estadísticas. Cada lista separa lo pendiente de lo hecho.
 
 | | |
 |---|---|
@@ -80,8 +81,8 @@ Descarga la aplicación en la sección **Releases** de este repositorio:
 
 | Archivo | Para qué |
 |---|---|
-| `CreatureJourney-Instalador-0.2.5.exe` | Instala `CreatureJourney.exe` y crea accesos en el escritorio y el menú Inicio |
-| `CreatureJourney-Portable-0.2.5.exe` | Se abre sin instalar; guarda sus datos al lado, en `PokemonJourney-datos` |
+| `CreatureJourney-Instalador-0.2.6.exe` | Instala `CreatureJourney.exe` y crea accesos en el escritorio y el menú Inicio |
+| `CreatureJourney-Portable-0.2.6.exe` | Se abre sin instalar; guarda sus datos al lado, en `PokemonJourney-datos` |
 
 > [!NOTE]
 > Los archivos no llevan firma digital, así que Windows puede mostrar «Windows protegió su PC» la primera vez.
@@ -119,7 +120,7 @@ Los juegos marcados como «Próximamente» se ven en la aplicación, pero todav�
 - **Empezar de cero.** Si empiezas de cero en ese mismo archivo, se abre como otra partida y la anterior se conserva.
 - **Sin partida guardada.** Se abre la última que tengas de ese juego en la aplicación. Si no hay ninguna, el juego se abre en modo guía.
 - **Guardar y exportar.** Todo se guarda al momento en el equipo. En **Ajustes** puedes exportar una partida a un archivo y restaurarla.
-- **Pronóstico.** El mapa de Teselia con el tiempo que hace hoy y los seis días siguientes en cada ciudad y ruta, según el calendario fijo del juego.
+- **El tiempo.** El mapa de Teselia con el tiempo que hace hoy y los seis días siguientes en cada ciudad y ruta, según el calendario fijo del juego.
 - **Soporte.** Un formulario para contar un fallo, una idea o una duda. Necesita conexión: el mensaje llega a una hoja de Google privada con lo que escribas y tu versión de la aplicación y de Windows, nada más. Arriba se ve la lista de errores conocidos, los que se están arreglando y los arreglados, con la versión que los corrige.
 
 ## melonDS
@@ -134,7 +135,7 @@ La aplicación solo lee: nunca escribe en la partida ni en el emulador.
 
 El **Resumen** de la partida saluda con tu personaje, marca en el mapa dónde estás y dice cuál es el siguiente paso de la historia. Con el juego abierto, el lugar, las medallas y el tiempo cambian solos. El tiempo parte del que marca el juego y desde ahí lo mide el reloj del PC: el turbo del emulador no lo acelera, la pausa no cuenta y solo suma con la aplicación abierta. El paso se deduce de tus medallas y de los lugares por los que pasas; si no acierta, se corrige con «Ya lo he hecho» o «Paso anterior».
 
-Durante un combate contra otro entrenador o en un encuentro especial (legendarios, singulares, encuentros fijos, los que fueron de N y los Claros Ocultos), el Resumen lo enseña en directo en el sitio del mapa, con los Pokémon y los escenarios del juego, y dice al final si has ganado o perdido. En Negra 2 y Blanca 2, Yakón tiene su propia entrada, desde la puerta de su gimnasio. **Mi equipo**, **Mis cajas** y «Sincronizar», en la bolsa, también leen el juego abierto. Los combates en directo solo se han comprobado con Pokémon Blanca 2 en español.
+Durante un combate contra otro entrenador o en un encuentro especial (legendarios, singulares, encuentros fijos, los que fueron de N y los Claros Ocultos), el Resumen lo enseña en directo en el sitio del mapa, con los Pokémon y los escenarios del juego, y dice al final si has ganado o perdido. Tienen entrada propia, con su sala y su música, los rivales importantes: el Alto Mando y los campeones, los últimos líderes de gimnasio, Yakón, N, Matís, Acromo, el Equipo Plasma, Ghechis y, en Negra 2 y Blanca 2, los 56 del Pokémon World Tournament. **Mi equipo**, **Mis cajas** y «Sincronizar», en la bolsa, también leen el juego abierto. Los combates en directo solo se han comprobado con Pokémon Blanca 2 en español.
 
 El modo en directo necesita Windows. Sin él, el aviso de captura llega al guardar dentro del juego y no hay aviso de los Pokémon que aparecen. Los juegos modificados no son compatibles.
 
