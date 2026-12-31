@@ -4,7 +4,9 @@
 
 <p align="center"><b>Tu compañero de viaje para los juegos de Pokémon de Nintendo DS:</b><br>consulta cada juego a fondo y sigue tu partida.</p>
 
-Creature Journey es una aplicación de Windows que funciona sin conexión y sin cuentas. Reúne rutas, ciudades, Pokédex, objetos, personajes y entrenadores de cada edición, sin mezclar datos entre juegos. Si juegas en melonDS, lee tu partida guardada y te muestra qué llevas y qué te falta.
+Creature Journey es una aplicación de Windows, en español y en inglés, que funciona sin conexión y sin cuentas. Reúne rutas, ciudades, Pokédex, objetos, personajes y entrenadores de cada edición, sin mezclar datos entre juegos. Si juegas en melonDS, lee tu partida guardada y te muestra qué llevas y qué te falta.
+
+**English:** Creature Journey is a free, fan-made Windows companion for Pokémon Black, White, Black 2 and White 2. It includes a full guide and follows your own playthrough live with melonDS. Download it from **Releases** and switch the language in **Ajustes, Idioma / Language**. It includes no games or ROMs, and it is not an emulator.
 
 La versión 0.2.0 es la mayor actualización hasta ahora: mira [qué trae](#novedades-de-la-020).
 
@@ -40,6 +42,9 @@ La primera versión era una guía con un cuaderno al lado. Desde entonces, la ap
 | Fichas conectadas | Lugares, Pokémon, objetos, personajes y entrenadores enlazan entre sí |
 | Portada | Teselia, Sinnoh y Johto, cada región con su fondo y su sonido |
 | Perfil | Iconos y fondos de Pokémon para tu partida |
+| Amigos | Ve en directo por dónde van tus amigos: juego, sitio, equipo, medallas y últimas capturas. Es opcional y se activa con un código |
+| Shiny hunt, Nuzlocke y calculadora de daño | Secciones propias, conectadas a tu partida |
+| Inglés | Toda la aplicación, en **Ajustes, Idioma** |
 | Soporte | Un formulario para contar fallos e ideas, y la lista de errores conocidos, en arreglo y arreglados |
 | Actualizaciones | Un botón que descarga, comprueba e instala la versión nueva |
 
@@ -82,8 +87,8 @@ Descarga la aplicación en la sección **Releases** de este repositorio:
 
 | Archivo | Para qué |
 |---|---|
-| `CreatureJourney-Instalador-0.2.15.exe` | Instala `CreatureJourney.exe` y crea accesos en el escritorio y el menú Inicio |
-| `CreatureJourney-Portable-0.2.15.exe` | Se abre sin instalar; guarda sus datos al lado, en `PokemonJourney-datos` |
+| `CreatureJourney-Instalador-0.2.16.exe` | Instala `CreatureJourney.exe` y crea accesos en el escritorio y el menú Inicio |
+| `CreatureJourney-Portable-0.2.16.exe` | Se abre sin instalar; guarda sus datos al lado, en `PokemonJourney-datos` |
 
 > [!NOTE]
 > Los archivos no llevan firma digital, así que Windows puede mostrar «Windows protegió su PC» la primera vez.
@@ -122,6 +127,7 @@ Los juegos marcados como «Próximamente» se ven en la aplicación, pero todav�
 - **Sin partida guardada.** Se abre la última que tengas de ese juego en la aplicación. Si no hay ninguna, el juego se abre en modo guía.
 - **Guardar y exportar.** Todo se guarda al momento en el equipo. En **Ajustes** puedes exportar una partida a un archivo y restaurarla.
 - **El tiempo.** El mapa de Teselia con el tiempo que hace hoy y los seis días siguientes en cada ciudad y ruta, según el calendario fijo del juego.
+- **Amigos.** Viene apagado. Al activarlo recibes un código para dárselo a tus amigos, y solo te ve quien aceptes. Necesita conexión: se envían a un servidor tu nombre y tu dibujo, el juego, el lugar, el tiempo, las medallas, el número de capturas, tu equipo y lo último que has hecho. Nunca tu archivo de guardado, tu correo, tus cajas ni tu bolsa. Puedes pausarlo o borrarlo todo desde la misma pantalla.
 - **Soporte.** Un formulario para contar un fallo, una idea o una duda. Necesita conexión: el mensaje llega a una hoja de Google privada con lo que escribas y tu versión de la aplicación y de Windows, nada más. Arriba se ve la lista de errores conocidos, los que se están arreglando y los arreglados, con la versión que los corrige.
 
 ## melonDS
