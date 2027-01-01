@@ -21,7 +21,8 @@
 **Con tu partida de melonDS**
 - **Tu progreso:** equipo, cajas, bolsa, medallas y lo que te falta en cada sitio.
 - **En directo:** dónde estás, el siguiente paso de la historia y tus combates, con entrada propia para los rivales importantes.
-- **Shiny hunt, Nuzlocke y amigos**, si los quieres usar.
+- **Shiny hunt y Nuzlocke**, si los quieres usar.
+- **Tu perfil y tus amigos:** quién está en línea y a qué juega.
 
 | Mapa | Medallero |
 |---|---|
@@ -86,7 +87,7 @@ Windows y melonDS abierto. Sin él, las capturas se detectan al guardar dentro d
 La guía y tu partida funcionan sin conexión y sin cuenta. Solo se usa internet para:
 
 - **Buscar versiones nuevas** y, si lo pides, descargar melonDS o poner al día los datos de los juegos.
-- **Amigos.** Viene apagado. Al activarlo se envían tu nombre y tu dibujo, el juego, el lugar, el tiempo, las medallas, el número de capturas, tu equipo y lo último que has hecho. Solo lo ve quien aceptes. Nunca se envían tu archivo de guardado, tu correo, tus cajas ni tu bolsa, y puedes pausarlo o borrarlo todo.
+- **Amigos.** Viene apagado. Al activarlo en tu perfil se envían tu nombre, tu icono, si estás en línea y a qué juego juegas. Solo lo ve quien aceptes. Nada más sale de tu equipo, y puedes pausarlo o borrarlo todo.
 - **Soporte.** El formulario envía lo que escribas y tu versión de la aplicación y de Windows.
 
 </details>
