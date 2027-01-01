@@ -1,159 +1,111 @@
-# Creature Journey
-
 <p align="center"><img src="docs/imagenes/portada.jpg" alt="Creature Journey: tu viaje Pokémon, juego a juego" width="100%"></p>
 
-<p align="center"><b>Tu compañero de viaje para los juegos de Pokémon de Nintendo DS:</b><br>consulta cada juego a fondo y sigue tu partida.</p>
+<h1 align="center">Creature Journey</h1>
 
-Creature Journey es una aplicación de Windows, en español y en inglés, que funciona sin conexión y sin cuentas. Reúne rutas, ciudades, Pokédex, objetos, personajes y entrenadores de cada edición, sin mezclar datos entre juegos. Si juegas en melonDS, lee tu partida guardada y te muestra qué llevas y qué te falta.
+<p align="center">Consulta a fondo Pokémon Negra, Blanca, Negra 2 y Blanca 2, y sigue tu partida mientras juegas.<br>Gratis para Windows, en español e inglés.</p>
 
-**English:** Creature Journey is a free, fan-made Windows companion for Pokémon Black, White, Black 2 and White 2. It includes a full guide and follows your own playthrough live with melonDS. Download it from **Releases** and switch the language in **Ajustes, Idioma / Language**. It includes no games or ROMs, and it is not an emulator.
-
-La versión 0.2.0 es la mayor actualización hasta ahora: mira [qué trae](#novedades-de-la-020).
-
-Hoy puedes usarla con cuatro juegos. Los demás aparecen en la aplicación como «Próximamente»: consulta la lista en [Juegos](#juegos).
+<p align="center"><a href="https://github.com/MarcoTecDev/creature-journey/releases/latest"><b>Descargar la última versión</b></a> · <a href="https://marcotecdev.github.io/creature-journey/">Página web y tráiler</a> · <a href="#english">English</a></p>
 
 > [!IMPORTANT]
-> **Creature Journey no incluye juegos ni ROM, y no los descarga ni dice dónde conseguirlos.** Es una guía que acompaña a los juegos que ya tienes. No es un emulador ni una página de descargas. Más detalle en [Qué es y qué no es](#qué-es-y-qué-no-es).
+> **No es un emulador y no incluye juegos ni ROM.** Tampoco los descarga ni dice dónde conseguirlos. Acompaña a los juegos que ya tienes.
 
-## Novedades de la 0.2.0
+![Resumen de una partida](docs/imagenes/captura-partida.jpg)
 
-La primera versión era una guía con un cuaderno al lado. Desde entonces, la aplicación acompaña a la partida mientras juegas.
+## Qué hace
 
-**La gran novedad: apariciones especiales.** Cuando te encuentras con un Pokémon único, el combate empieza con una pequeña escena en píxel dibujada para él, con su lugar y su historia.
+**Con cualquier juego, sin partida**
+- **Mapa** de Teselia, con las imágenes reales de rutas y ciudades al acercarte.
+- **Pokédex, objetos, personajes y entrenadores**, enlazados entre sí y sin mezclar ediciones.
+- **Builds** de Smogon y **calculadora de daño** contra el equipo de cada rival.
 
-- **Legendarios y singulares.** Cada uno tiene su escena, con su lugar, sus colores, sus efectos y su grito.
-- **Encuentros fijos.** Los que esperan en un punto concreto, como Crustle en la Gruta Marina o Musharna en el Solar de los Sueños.
-- **Los amigos de N.** Los Pokémon que lo acompañaron vuelven con un recuerdo suyo.
-- **Claros Ocultos.** Una pared de hojas se abre y alguien asoma entre la hierba.
+**Con tu partida de melonDS**
+- **Tu progreso:** equipo, cajas, bolsa, medallas y lo que te falta en cada sitio.
+- **En directo:** dónde estás, el siguiente paso de la historia y tus combates, con entrada propia para los rivales importantes.
+- **Shiny hunt, Nuzlocke y amigos**, si los quieres usar.
 
-**Todo lo que ha llegado desde la 0.1.0**
-
-| Apartado | Qué hace |
+| Mapa | Medallero |
 |---|---|
-| Combate en directo | El Resumen enseña los combates contra entrenadores mientras los juegas, también de dos contra dos, triples y rotatorios |
-| Resumen vivo | Tu personaje, dónde estás en el mapa y el siguiente paso de la historia |
-| Mi equipo y Mis cajas | Se leen de la partida, sin escribir nada |
-| Mi bolsa | Las bolsas del juego en píxel, con «Sincronizar» |
-| Medallero | Estuche y medallas en 3D que se giran, con la ficha de cada líder |
-| El tiempo | El tiempo de Teselia hoy y los seis días siguientes |
-| Avisos | Registro con capturas, niveles, evoluciones, movimientos, combates, medallas, objetos y lugares |
-| Mapa | Al acercarte aparecen las imágenes reales de rutas y zonas, hasta entrar en ellas |
-| Builds | Las de Smogon para la quinta generación, en español, individuales y de dobles, en la ficha de cada Pokémon |
-| Fichas conectadas | Lugares, Pokémon, objetos, personajes y entrenadores enlazan entre sí |
-| Portada | Teselia, Sinnoh y Johto, cada región con su fondo y su sonido |
-| Perfil | Iconos y fondos de Pokémon para tu partida |
-| Amigos | Ve en directo por dónde van tus amigos: juego, sitio, equipo, medallas y últimas capturas. Es opcional y se activa con un código |
-| Shiny hunt, Nuzlocke y calculadora de daño | Secciones propias, conectadas a tu partida |
-| Inglés | Toda la aplicación, en **Ajustes, Idioma** |
-| Soporte | Un formulario para contar fallos e ideas, y la lista de errores conocidos, en arreglo y arreglados |
-| Actualizaciones | Un botón que descarga, comprueba e instala la versión nueva |
-
-## Dos modos, siempre a un clic
-
-El selector «Guía / Partida» del lateral cambia de modo en la misma página. Los dos tienen seis secciones, con sus apartados en pestañas; en la partida, lo tuyo va delante.
-
-![Modo guía: todo el juego para consultar](docs/imagenes/modo-guia.jpg)
-
-La enciclopedia del juego: mapa, rutas y ciudades, Pokédex, dónde conseguir cada Pokémon, objetos, historia y personajes, gimnasios, eventos y comparador de versiones.
-
-| | |
-|---|---|
-| ![Mapa de Teselia](docs/imagenes/captura-guia.jpg) | ![Personajes](docs/imagenes/captura-personajes.jpg) |
-
-![Modo partida: lo que llevas y lo que te falta](docs/imagenes/modo-partida.jpg)
-
-Tu aventura: resumen, equipo, cajas, medallas, Pokémon capturados, bolsa, logros y estadísticas. Cada lista separa lo pendiente de lo hecho.
-
-| | |
-|---|---|
-| ![Resumen de la partida](docs/imagenes/captura-partida.jpg) | ![Medallero](docs/imagenes/captura-medallas.jpg) |
-
-## Qué es y qué no es
-
-| Sí | No |
-|---|---|
-| Una guía para consultar cada juego | Un juego de Pokémon |
-| Un cuaderno que sigue tu partida | Un emulador: no ejecuta juegos |
-| Una aplicación gratuita hecha por aficionados | Un producto oficial de Nintendo o The Pokémon Company |
-
-- **Los juegos no están aquí.** Ni el repositorio ni la aplicación contienen ROM, BIOS, claves o copias de los juegos.
-- **No nos los pidas.** No los proporcionamos, no enlazamos a ellos y no ayudamos a encontrarlos. El juego lo pones tú, a partir de una copia tuya y según las leyes de tu país.
-- **La guía funciona sin ningún juego.** Solo hace falta para el modo partida, que lee tu archivo guardado y nunca lo modifica.
-- **melonDS es otro proyecto.** Si no lo tienes, la aplicación puede descargar su versión oficial. Ese emulador tampoco trae juegos.
+| ![Mapa de Teselia](docs/imagenes/captura-guia.jpg) | ![Medallero](docs/imagenes/captura-medallas.jpg) |
+| **Personajes** | **Juegos** |
+| ![Personajes](docs/imagenes/captura-personajes.jpg) | ![Juegos disponibles y próximos](docs/imagenes/captura-juegos.jpg) |
 
 ## Descargar
 
-Descarga la aplicación en la sección **Releases** de este repositorio:
+Los dos archivos están en la [última versión](https://github.com/MarcoTecDev/creature-journey/releases/latest):
 
 | Archivo | Para qué |
 |---|---|
-| `CreatureJourney-Instalador-0.2.17.exe` | Instala `CreatureJourney.exe` y crea accesos en el escritorio y el menú Inicio |
-| `CreatureJourney-Portable-0.2.17.exe` | Se abre sin instalar; guarda sus datos al lado, en `PokemonJourney-datos` |
+| `CreatureJourney-Instalador` | La opción normal. Se instala y se actualiza con un botón |
+| `CreatureJourney-Portable` | Se abre sin instalar y guarda sus datos al lado |
 
-> [!NOTE]
-> Los archivos no llevan firma digital, así que Windows puede mostrar «Windows protegió su PC» la primera vez.
+Los archivos no llevan firma digital, así que Windows puede mostrar «Windows protegió su PC» la primera vez.
 
-La aplicación mira al abrirse si hay una versión nueva publicada aquí. Si la hay, el botón verde de arriba pone «Actualizar»: al pulsarlo se descarga el instalador, se comprueba su huella SHA-256 y se instala. Tarda alrededor de un minuto, con un cartel en pantalla, y la aplicación se abre sola al terminar. En la portable abre la página de descarga. No se envía ningún dato tuyo.
+## Empezar
 
-La versión 0.1.0 no tiene ese botón: para pasar a la siguiente, descarga el instalador a mano una vez.
+1. Abre la aplicación y elige tu juego. Sin partida se abre la guía, que funciona sin conexión.
+2. Para seguir tu partida necesitas [melonDS](https://melonds.kuribo64.net) y tu propio juego. La aplicación busca melonDS sola; si no lo encuentra, indícalo en **Ajustes**.
+3. Juega con la aplicación abierta. El progreso se actualiza solo.
 
-La versión instalada guarda partidas y ajustes en `%APPDATA%\PokemonJourney`, fuera del programa: actualizar o desinstalar no los borra. La carpeta conserva el nombre antiguo para no perder partidas.
-
-Las dos versiones no comparten datos. Para pasar una partida de una a otra, expórtala y restáurala en **Ajustes**.
+Tu partida **solo se lee**: la aplicación nunca escribe en ella ni en el emulador.
 
 ## Juegos
 
-| Juego | Región | Estado |
-|---|---|---|
-| Pokémon Edición Negra | Teselia | Disponible |
-| Pokémon Edición Blanca | Teselia | Disponible |
-| Pokémon Edición Negra 2 | Teselia | Disponible |
-| Pokémon Edición Blanca 2 | Teselia | Disponible |
-| Pokémon Edición Diamante | Sinnoh | Próximamente |
-| Pokémon Edición Perla | Sinnoh | Próximamente |
-| Pokémon Edición Platino | Sinnoh | Próximamente |
-| Pokémon Edición Oro HeartGold | Johto | Próximamente |
-| Pokémon Edición Plata SoulSilver | Johto | Próximamente |
+| Disponibles | Próximamente, sin fecha |
+|---|---|
+| Negra, Blanca, Negra 2 y Blanca 2 | Diamante, Perla y Platino |
+| | HeartGold y SoulSilver |
 
-Los juegos marcados como «Próximamente» se ven en la aplicación, pero todavía no se pueden abrir. No tienen fecha.
+## Preguntas frecuentes
 
-![Pantalla Videojuegos, con los juegos disponibles y los próximos](docs/imagenes/captura-juegos.jpg)
+<details><summary><b>¿Dónde se guardan mis datos?</b></summary>
 
-## Tus partidas
+La versión instalada usa `%APPDATA%\PokemonJourney`, fuera del programa: actualizar o desinstalar no los borra. La portable usa la carpeta `PokemonJourney-datos`, a su lado. Las dos no comparten datos; para pasar una partida de una a otra, expórtala y restáurala en **Ajustes**.
 
-- **Abrir.** Al pulsar un juego disponible se abre su partida guardada de melonDS. El nombre, el tiempo, las medallas y la Pokédex salen del `.sav`. La aplicación la muestra como «Save de &lt;nombre&gt;».
-- **Marcar tu avance.** Los objetos, lugares, entrenadores, intercambios y eventos no se leen del archivo: los marcas tú.
-- **Empezar de cero.** Si empiezas de cero en ese mismo archivo, se abre como otra partida y la anterior se conserva.
-- **Sin partida guardada.** Se abre la última que tengas de ese juego en la aplicación. Si no hay ninguna, el juego se abre en modo guía.
-- **Guardar y exportar.** Todo se guarda al momento en el equipo. En **Ajustes** puedes exportar una partida a un archivo y restaurarla.
-- **El tiempo.** El mapa de Teselia con el tiempo que hace hoy y los seis días siguientes en cada ciudad y ruta, según el calendario fijo del juego.
-- **Amigos.** Viene apagado. Al activarlo recibes un código para dárselo a tus amigos, y solo te ve quien aceptes. Necesita conexión: se envían a un servidor tu nombre y tu dibujo, el juego, el lugar, el tiempo, las medallas, el número de capturas, tu equipo y lo último que has hecho. Nunca tu archivo de guardado, tu correo, tus cajas ni tu bolsa. Puedes pausarlo o borrarlo todo desde la misma pantalla.
-- **Soporte.** Un formulario para contar un fallo, una idea o una duda. Necesita conexión: el mensaje llega a una hoja de Google privada con lo que escribas y tu versión de la aplicación y de Windows, nada más. Arriba se ve la lista de errores conocidos, los que se están arreglando y los arreglados, con la versión que los corrige.
+</details>
 
-## melonDS
+<details><summary><b>¿Cómo se actualiza?</b></summary>
 
-Al arrancar, la aplicación de Windows busca melonDS sin preguntar nada. Si está, recuerda esa copia y no vuelve a buscarla mientras siga en su sitio. Si no está, en **Ajustes** puedes indicar la ruta de `melonDS.exe` o descargar la versión oficial, cuya huella SHA-256 se comprueba antes de instalarla.
+Al abrirse, mira si hay una versión nueva publicada aquí. Si la hay, sale el botón «Actualizar»: descarga el instalador, comprueba su huella SHA-256 y lo instala en un minuto, más o menos. En la portable abre la página de descarga. La versión 0.1.0 no tiene ese botón: la primera vez, descarga el instalador a mano.
 
-1. Pulsa el juego en la portada: su partida queda enlazada. En **Ajustes, Avisos en la partida** puedes elegir otro archivo `.sav`.
-2. Deja la aplicación abierta mientras juegas. Verás un aviso al capturar un Pokémon y otro cuando aparezca uno que te falta. Cada aviso tiene su interruptor.
-3. En el modo partida, el registro **Avisos** guarda todo lo que ha ido saliendo, con su hora: capturas, Pokémon que te faltan o que ya tienes, los de tu equipo que se debilitan, suben de nivel, evolucionan o aprenden un movimiento, combates ganados y perdidos, medallas y lugares nuevos. Cada tipo tiene su color.
+</details>
 
-La aplicación solo lee: nunca escribe en la partida ni en el emulador.
+<details><summary><b>¿Qué se lee de la partida y qué marco yo?</b></summary>
 
-El **Resumen** de la partida saluda con tu personaje, marca en el mapa dónde estás y dice cuál es el siguiente paso de la historia. Con el juego abierto, el lugar, las medallas y el tiempo cambian solos. El tiempo parte del que marca el juego y desde ahí lo mide el reloj del PC: el turbo del emulador no lo acelera, la pausa no cuenta y solo suma con la aplicación abierta. El paso se deduce de tus medallas y de los lugares por los que pasas; si no acierta, se corrige con «Ya lo he hecho» o «Paso anterior».
+El nombre, el tiempo, el equipo, las cajas, la bolsa, las medallas y la Pokédex salen de tu partida. Los objetos, lugares, entrenadores, intercambios y eventos los marcas tú. Si empiezas de cero en el mismo archivo, se abre como otra partida y la anterior se conserva.
 
-Durante un combate contra otro entrenador o en un encuentro especial (legendarios, singulares, encuentros fijos, los que fueron de N y los Claros Ocultos), el Resumen lo enseña en directo en el sitio del mapa, con los Pokémon y los escenarios del juego, y dice al final si has ganado o perdido. Tienen entrada propia, con su sala y su música, los rivales importantes: el Alto Mando y los campeones, los últimos líderes de gimnasio, Yakón, N, Matís, Acromo, el Equipo Plasma, Ghechis y, en Negra 2 y Blanca 2, los 56 del Pokémon World Tournament. **Mi equipo**, **Mis cajas** y «Sincronizar», en la bolsa, también leen el juego abierto. Los combates en directo solo se han comprobado con Pokémon Blanca 2 en español.
+</details>
 
-El modo en directo necesita Windows. Sin él, el aviso de captura llega al guardar dentro del juego y no hay aviso de los Pokémon que aparecen. Los juegos modificados no son compatibles.
+<details><summary><b>¿Qué necesita el modo en directo?</b></summary>
 
-La lectura en directo no se ha comprobado con todas las ediciones disponibles.
+Windows y melonDS abierto. Sin él, las capturas se detectan al guardar dentro del juego. Los combates en directo solo se han comprobado con Pokémon Blanca 2 en español. La lectura en directo no se ha comprobado con todas las ediciones disponibles. Los juegos modificados no son compatibles.
 
-## Centro de datos
+</details>
 
-Los datos de los juegos disponibles vienen incluidos y funcionan sin conexión. En **Datos** puedes, por juego, comprobar su integridad o traer lo último de las fuentes, para lo que sí hace falta conexión. Antes de aplicar nada se valida; si algo falla, se queda lo que había. Las partidas no cambian.
+<details><summary><b>¿Qué se envía por internet?</b></summary>
 
-Cada registro guarda su fuente, enlace, ediciones, fecha de verificación y confianza. Lo que las fuentes no aclaran sale como «Pendiente de revisión».
+La guía y tu partida funcionan sin conexión y sin cuenta. Solo se usa internet para:
 
+- **Buscar versiones nuevas** y, si lo pides, descargar melonDS o poner al día los datos de los juegos.
+- **Amigos.** Viene apagado. Al activarlo se envían tu nombre y tu dibujo, el juego, el lugar, el tiempo, las medallas, el número de capturas, tu equipo y lo último que has hecho. Solo lo ve quien aceptes. Nunca se envían tu archivo de guardado, tu correo, tus cajas ni tu bolsa, y puedes pausarlo o borrarlo todo.
+- **Soporte.** El formulario envía lo que escribas y tu versión de la aplicación y de Windows.
+
+</details>
+
+<details><summary><b>¿De dónde salen los datos?</b></summary>
+
+De las fuentes citadas [más abajo](#fuentes-y-aviso-legal), incluidos en la aplicación. Cada registro guarda su fuente, fecha de verificación y confianza. Lo que las fuentes no aclaran sale como «Pendiente de revisión».
+
+</details>
+
+¿Un fallo o una idea? Cuéntalo en **Soporte**, dentro de la aplicación.
+
+## English
+
+Creature Journey is a free, fan-made Windows companion for Pokémon Black, White, Black 2 and White 2. It includes a full offline guide and, with [melonDS](https://melonds.kuribo64.net), follows your own playthrough: team, boxes, bag, Badges, live battles and what you are missing in each place.
+
+- **Download:** get the installer or the portable version from the [latest release](https://github.com/MarcoTecDev/creature-journey/releases/latest).
+- **Switch to English:** open **Ajustes, Idioma / Language**.
+- **It is not an emulator and includes no games or ROMs.** Your save file is only read, never changed.
 
 ## Licencia
 
